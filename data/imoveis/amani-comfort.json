@@ -1,0 +1,20 @@
+{
+  "fotos": [
+    "img/ama_torre.webp",
+    "img/ama_torre2.webp",
+    "img/ama_lounge.webp"
+  ],
+  "titulo": "Amani Comfort",
+  "tipo": "Lançamento",
+  "local": "Próximo ao Shopping Goiabeiras · Cuiabá",
+  "preco": "Consulte",
+  "area": 118,
+  "suites": 4,
+  "extra": "A menos de 100 m do Shopping Goiabeiras",
+  "resumo": "Lançamento a menos de 100 metros do Shopping Goiabeiras, com plantas de 4 suítes e opção compacta de 118 m².",
+  "diferenciais": "A menos de 100 metros do Shopping Goiabeiras\nPlantas com 4 suítes\nOpção de planta compacta com 118 m²\nÁreas comuns com lounge decorado",
+  "video": "vid/amani.mp4",
+  "preco_antigo": "",
+  "publicado": true,
+  "ordem": 5
+}
